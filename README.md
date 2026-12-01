@@ -20,7 +20,7 @@ The project is based on the following files:
 - the span task calls a separate file ``span-task.js``
 - the preprocessing folder helps creating the experiment lists
 
-The experiment comprises several steps (e.g. instructions, training phase, experiment phase, operation span task, debrief) as well as several validity checks (e.g. instruction test, comprehension questions...). Everything is detailed in the appendix of the [paper](10.18653/2026.findings-emnlp.1360).
+The experiment comprises several steps (e.g. instructions, training phase, experiment phase, operation span task, debrief) as well as several validity checks (e.g. instruction test, comprehension questions...). Everything is detailed in the appendix of the [paper](https://doi.org/10.18653/2026.findings-emnlp.1360).
 
 
 
