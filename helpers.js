@@ -2115,7 +2115,7 @@ function computeAccuracy(participantID) {
 function saveData(filename, data) {
   return new Promise((resolve, reject) => {
     const xhr = new XMLHttpRequest();
-    xhr.open('POST', "https://gazouilloire.llf-paris.fr/jspsych-record-nn01/write_data.php", true);
+    xhr.open('POST', "https://server-address/write_data.php", true);
 
     const formData = new FormData();
     formData.append("filename", filename);
