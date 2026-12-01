@@ -24,7 +24,7 @@ The experiment comprises several steps (e.g. instructions, training phase, exper
 
 
 
-The collected data is part of an open-source dataset [**StructuralCost**](https://doi.org/10.34847/nkl.7c467lyv) published at EMNLP 2026.
+The collected data is part of an **open-source dataset** [**StructuralCost**](https://doi.org/10.34847/nkl.7c467lyv) published at EMNLP 2026.
 
 
 
