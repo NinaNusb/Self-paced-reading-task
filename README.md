@@ -1,7 +1,7 @@
 
 # Self-Paced Reading Task Experiment
 
-This repo contains the code to collect **self-paced reading times** and **working memory scores** online using **Prolific platform** (but is easily configurable and adaptable to different datasets and platforms). 
+This repo contains the code to collect **self-paced reading times** and **working memory scores** online using **Prolific** (but is easily configurable and adaptable to different datasets and platforms). 
 Additionally, this experiment includes a span task to get working memory scores for each participant, which has also been adapted from Titus von der Malsburg's [original work](https://github.com/tmalsburg/py-span-task) - See von der Malsburg, T. (2015). Py-Span-Task -- A software for testing working memory span. doi: 10.5281/zenodo.18238
 
 To use it:
