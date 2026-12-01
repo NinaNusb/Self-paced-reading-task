@@ -5,9 +5,9 @@ This repo contains the code to collect **self-paced reading times** and **workin
 Additionally, this experiment includes a span task to get working memory scores for each participant, which has been adapted from Titus von der Malsburg's [original work](https://github.com/tmalsburg/py-span-task).
 
 To use it:
-- add the experiment list to the ``data/`` folder 
+- add the experiment lists to the ``data/`` folder 
 - create a dedicated folder for each experiment list on an online server
-- link it to a server that will store the results
+- link it to a server that will store the results (``helpers.js/saveData()``)
 
 ⚠️ If you're using the same process as us, make sure to change:
 - the experiment list number in ``experiment.js`` (assignedList)
