@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Self-paced reading</title>
+    <!-- jsPsych core library -->
+    <script type="application/javascript" src="https://unpkg.com/jspsych@7.3.4"></script>
+
+    <!-- jsPsych plugins with specific JS file paths -->
+    <!-- <script type="application/javascript" src="https://unpkg.com/@jspsych/plugin-html-keyboard-response@1.1.3"></script> -->
+    <script src="jspsych/plugin-html-keyboard-response.js"></script>
+    <script src="https://unpkg.com/@jspsych/plugin-call-function@1.1.3"></script>
+    <script src="jspsych/plugin-survey-text.js"></script>
+    <script type="application/javascript" src="https://unpkg.com/@jspsych/plugin-html-button-response@1.2.0"></script>
+    <script type="application/javascript" src="https://unpkg.com/@jspsych/plugin-survey-likert@1.1.3/dist/index.js"></script>
+    <!-- <script type="application/javascript" src="https://unpkg.com/@jspsych/plugin-survey-multi-choice@1.1.1"></script> -->
+    <script src="jspsych/plugin-survey-multi-choice.js"></script>
+    <script type="application/javascript" src="https://unpkg.com/@jspsych/plugin-survey-html-form"></script>
+    <script type="application/javascript" src="https://unpkg.com/@jspsych-contrib/plugin-self-paced-reading@2.0.0"></script> <!-- Added /dist/index.js to resolve issue: Refused to execute https://unpkg.com/@jspsych-contrib/plugin-self-paced-reading@2.0.0 as script because "X-Content-Type-Options: nosniff" was given and its Content-Type is not a script MIME type.-->
+
+    <!-- Other libraries -->
+    <script type="application/javascript" src="https://unpkg.com/showdown/dist/showdown.min.js"></script>
+    <script type="application/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/seedrandom/3.0.5/seedrandom.min.js"></script>
+
+    
+    <!-- jsPsych CSS -->
+    <link href="https://unpkg.com/jspsych@7.3.4/css/jspsych.css" rel="stylesheet" type="text/css"/>
+
+    <!-- Custom CSS -->
+    <link href="style.css" rel="stylesheet" type="text/css"/>
+
+     
+  </head>
+  <body>
+    <!-- The jsPsych progress bar is rendered automatically by the library -->
+    <!-- Custom accuracy Progress Bar (for question answering) -->
+    <div style="margin: 10px; text-align: center;">
+      <div style="display: flex; align-items: center; justify-content: center;">
+        <div id="accuracy-label" style="margin-right: 10px;">Question answering score: </div>
+        <progress id="accuracy-bar" value="0" max="100"></progress>
+      </div>
+    </div>
+    
+
+    <!-- New container for jsPsych content -->
+    <div id="jspsych-container" class="jspsych-display-element"></div>
+    
+    <!-- Custom scripts -->
+    <script type="application/javascript" src="helpers.js"></script>
+    <script type="application/javascript" src="span_task.js"></script> 
+    <script type="application/javascript" src="experiment.js"></script> 
+    
+  </body>
+  
+</html>
+  
+

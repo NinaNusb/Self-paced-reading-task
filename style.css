@@ -1,0 +1,267 @@
+/* ===== Global Base Styles ===== */
+body {
+  font-family: "Inter", "Arial", sans-serif;
+  background-color: #f7f8fa;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+.jspsych-display-element {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Helvetica', sans-serif; 
+  text-align: center;
+  margin: 0;
+}
+
+.jspsych-content {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* ===== General Container ===== */
+.experiment-container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 30px 40px;
+  line-height: 1.7;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Variants */
+.experiment-container.centered {
+  text-align: center;
+}
+
+.experiment-container.justified {
+  text-align: justify;
+}
+
+/* Headers */
+.experiment-container h1,
+.experiment-container h2 {
+  color: #2c3e50;
+  margin-bottom: 25px;
+}
+
+.experiment-container h1 {
+  font-size: 32px;
+}
+
+.experiment-container h2 {
+  font-size: 26px;
+  text-align: center;
+}
+
+/* Paragraphs */
+.experiment-container p {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+/* Logos */
+.logo {
+  display: block;
+  margin: 0 auto 20px auto;
+  max-width: 200px;
+  height: auto;
+}
+
+/* Prompts */
+.prompt {
+  text-align: center;
+  font-style: italic;
+  color: #555;
+  margin-top: 30px;
+  font-size: 16px;
+}
+
+/* Highlighted and emphasized text */
+.highlight {
+  color: #1a73e8;
+  font-weight: bold;
+}
+
+.emphasis {
+  font-style: italic;
+}
+
+/* Blockquotes */
+blockquote {
+  font-style: italic;
+  text-align: center;
+  background-color: #f4f6f8;
+  border-left: 4px solid #2c3e50;
+  margin: 20px auto;
+  padding: 15px 25px;
+  border-radius: 10px;
+  max-width: 700px;
+  color: #333;
+}
+
+blockquote::before,
+blockquote::after {
+  content: "“";
+  font-size: 1.2em;
+  color: #999;
+  vertical-align: top;
+}
+
+blockquote::after {
+  content: "”";
+  vertical-align: bottom;
+}
+
+/* List styling */
+ul {
+  list-style-type: disc;
+  margin: 10px auto;
+  padding-left: 20px;
+  text-align: left;
+  width: fit-content;
+}
+
+/* Accuracy bar */
+#accuracy-bar {
+  display: block;
+  width: 50%;
+  height: 15px;
+  background-color: #e0dcdc;
+  border-radius: 10px;
+}
+
+#accuracy-bar::-webkit-progress-value {
+  background-color: #4caf50;
+}
+
+#accuracy-bar::-moz-progress-bar {
+  background-color: #4caf50;
+}
+
+#accuracy-bar::-webkit-progress-bar {
+  background-color: #e0dcdc;
+}
+
+#accuracy-label {
+  font-family: Arial;
+  font-size: 15px;
+  color: #6e6e6e;
+}
+
+/* Key boxes */
+.key-instructions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  margin: 30px 0;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.key-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f3f4f6;
+  border: 2px solid #d0d0d0;
+  border-radius: 12px;
+  padding: 20px 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.key-box:hover {
+  transform: translateY(-2px);
+}
+
+.key {
+  display: inline-block;
+  background-color: #2c3e50;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  padding: 8px 18px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* Centered lines inside justified containers */
+.centered-line {
+  display: block;
+  text-align: center;
+  margin: 1.5em 0;
+}
+
+/* Example blocks */
+.example-block {
+  margin-left: 40px;
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: #fff;
+  border-left: 4px solid #2c3e50;
+}
+
+/* Prolific return button */
+.prolific-button {
+  padding: 12px 24px;
+  font-size: 18px;
+  background-color: #2c3e50;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.prolific-button:hover {
+  background-color: #34495e;
+}
+
+/* MEMORY TEST */
+.equation-block {
+  display: inline-block; 
+  text-align: center; 
+  margin-top: 250px; 
+  font-size:34px;
+}
+
+.feedback-block {
+  display: inline-block; 
+  text-align: center;
+  color: #555555;
+  font-size: 20px;
+  margin-top: 250px;
+}
+
+.score-container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 30px 40px;
+  line-height: 1.7;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-top: 250px;
+}
+
+.letter-block {
+  display: inline-block; 
+  text-align: center;
+  font-size: 34px;
+  margin-top: 250px;
+}
+
+.button-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-gap: 10px;
+  margin-top: 20px;
+}
